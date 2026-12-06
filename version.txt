@@ -1,0 +1,15 @@
+Version resource of Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe
+===========================================================================
+
+File version:    1.0.0.0
+Product version: 1.0.0.1
+
+[000004b0]
+  CompanyName: 3DMGAME
+  FileDescription: Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer
+  FileVersion: 1.0.0.0
+  InternalName: Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer
+  LegalCopyright: FLiNG Copyright (C) 2025
+  OriginalFilename: Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe
+  ProductName: Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer
+  ProductVersion: 1.0.0.9

@@ -1,0 +1,16 @@
+Windows executable
+==================
+
+Uploaded file: native EXE, x86-64, Windows GUI subsystem.
+Product Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer, company 3DMGAME, version 1.0.0.0, original name Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe.
+6 sections, 152 imported symbols from 9 libraries, 0 exports — listed in info/pe.json, info/imports.txt and info/exports.txt.
+14 resource entries; 10 written to resources/, 1 icon file rebuilt.
+
+No supported installer payload was identified in this executable. If this is a web bootstrap installer, its application files may be absent from the upload. Application payloads are never downloaded or installer actions executed by this service.
+
+What this result contains
+-------------------------
+info/       metadata read out of the file's own headers. Not source.
+resources/  data the binary carries — icons, version block, manifest, strings. Not source.
+
+Native machine code is not decompiled here. A .NET assembly keeps its types, method signatures and metadata, which is what makes C# recovery possible; a binary compiled from C, C++, Delphi or Rust keeps none of that, and recovering readable source from it is a different problem this site does not solve. A disassembler such as Ghidra or IDA is what reads that code.

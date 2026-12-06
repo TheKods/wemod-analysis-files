@@ -1,0 +1,273 @@
+{
+  "file" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe",
+  "source" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe",
+  "sizeBytes" : 24099328,
+  "format" : "PE32+",
+  "kind" : "EXE",
+  "architecture" : "x86-64",
+  "machine" : "0x8664",
+  "subsystem" : "Windows GUI",
+  "managed" : false,
+  "timestamp" : 1765912557,
+  "timestampUtc" : "2025-12-16T19:15:57Z",
+  "linkerVersion" : "14.44",
+  "entryPointRva" : 677540,
+  "imageBase" : 5368709120,
+  "sectionAlignment" : 4096,
+  "fileAlignment" : 512,
+  "sizeOfImage" : 24125440,
+  "checksum" : 0,
+  "characteristics" : [ "EXECUTABLE_IMAGE", "LARGE_ADDRESS_AWARE" ],
+  "dllCharacteristics" : [ "HIGH_ENTROPY_VA", "DYNAMIC_BASE", "NX_COMPAT", "TERMINAL_SERVER_AWARE" ],
+  "sections" : [ {
+    "name" : ".text",
+    "virtualAddress" : 4096,
+    "virtualSize" : 886448,
+    "rawSize" : 886784,
+    "rawOffset" : 1024,
+    "flags" : [ "CODE", "EXECUTE", "READ" ]
+  }, {
+    "name" : ".rdata",
+    "virtualAddress" : 892928,
+    "virtualSize" : 298672,
+    "rawSize" : 299008,
+    "rawOffset" : 887808,
+    "flags" : [ "INITIALIZED_DATA", "READ" ]
+  }, {
+    "name" : ".data",
+    "virtualAddress" : 1191936,
+    "virtualSize" : 25508,
+    "rawSize" : 10752,
+    "rawOffset" : 1186816,
+    "flags" : [ "INITIALIZED_DATA", "READ", "WRITE" ]
+  }, {
+    "name" : ".pdata",
+    "virtualAddress" : 1220608,
+    "virtualSize" : 33924,
+    "rawSize" : 34304,
+    "rawOffset" : 1197568,
+    "flags" : [ "INITIALIZED_DATA", "READ" ]
+  }, {
+    "name" : ".rsrc",
+    "virtualAddress" : 1257472,
+    "virtualSize" : 22863088,
+    "rawSize" : 22863360,
+    "rawOffset" : 1231872,
+    "flags" : [ "INITIALIZED_DATA", "READ" ]
+  }, {
+    "name" : ".reloc",
+    "virtualAddress" : 24121344,
+    "virtualSize" : 3648,
+    "rawSize" : 4096,
+    "rawOffset" : 24095232,
+    "flags" : [ "INITIALIZED_DATA", "DISCARDABLE", "READ" ]
+  } ],
+  "dataDirectories" : [ {
+    "index" : 1,
+    "name" : "import",
+    "rva" : 1187200,
+    "size" : 200
+  }, {
+    "index" : 2,
+    "name" : "resource",
+    "rva" : 1257472,
+    "size" : 22863088
+  }, {
+    "index" : 3,
+    "name" : "exception",
+    "rva" : 1220608,
+    "size" : 33924
+  }, {
+    "index" : 5,
+    "name" : "baseRelocation",
+    "rva" : 24121344,
+    "size" : 3648
+  }, {
+    "index" : 6,
+    "name" : "debug",
+    "rva" : 1111776,
+    "size" : 28
+  }, {
+    "index" : 9,
+    "name" : "tls",
+    "rva" : 1112192,
+    "size" : 40
+  }, {
+    "index" : 10,
+    "name" : "loadConfig",
+    "rva" : 1111456,
+    "size" : 320
+  }, {
+    "index" : 12,
+    "name" : "importAddressTable",
+    "rva" : 892928,
+    "size" : 1288
+  } ],
+  "authenticode" : {
+    "certificateTablePresent" : false,
+    "verified" : false,
+    "note" : "Only the presence and size of the certificate table are reported. No hash is computed, no certificate chain is built, and nothing here is a signature validity check."
+  },
+  "imports" : {
+    "libraries" : 9,
+    "symbols" : 152,
+    "byLibrary" : [ {
+      "name" : "KERNEL32.dll",
+      "delayLoad" : false,
+      "symbols" : 129,
+      "truncated" : false
+    }, {
+      "name" : "USER32.dll",
+      "delayLoad" : false,
+      "symbols" : 3,
+      "truncated" : false
+    }, {
+      "name" : "ADVAPI32.dll",
+      "delayLoad" : false,
+      "symbols" : 4,
+      "truncated" : false
+    }, {
+      "name" : "SHELL32.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    }, {
+      "name" : "ole32.dll",
+      "delayLoad" : false,
+      "symbols" : 4,
+      "truncated" : false
+    }, {
+      "name" : "OLEAUT32.dll",
+      "delayLoad" : false,
+      "symbols" : 6,
+      "truncated" : false
+    }, {
+      "name" : "mscoree.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    }, {
+      "name" : "VERSION.dll",
+      "delayLoad" : false,
+      "symbols" : 3,
+      "truncated" : false
+    }, {
+      "name" : "WINMM.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    } ]
+  },
+  "exports" : {
+    "library" : null,
+    "symbols" : 0,
+    "truncated" : false
+  },
+  "resources" : {
+    "entries" : 14,
+    "extracted" : 10,
+    "iconsReassembled" : 1,
+    "budgetExhausted" : false,
+    "inventory" : [ {
+      "type" : "COVER",
+      "typeId" : -1,
+      "id" : "117",
+      "language" : 2052,
+      "sizeBytes" : 120131
+    }, {
+      "type" : "REMOTE",
+      "typeId" : -1,
+      "id" : "246",
+      "language" : 2052,
+      "sizeBytes" : 4
+    }, {
+      "type" : "REMOTE",
+      "typeId" : -1,
+      "id" : "250",
+      "language" : 1033,
+      "sizeBytes" : 142848
+    }, {
+      "type" : "REMOTE",
+      "typeId" : -1,
+      "id" : "256",
+      "language" : 1033,
+      "sizeBytes" : 22279680
+    }, {
+      "type" : "UI",
+      "typeId" : -1,
+      "id" : "101",
+      "language" : 2052,
+      "sizeBytes" : 198656
+    }, {
+      "type" : "WAVE",
+      "typeId" : -1,
+      "id" : "103",
+      "language" : 2052,
+      "sizeBytes" : 10754
+    }, {
+      "type" : "WAVE",
+      "typeId" : -1,
+      "id" : "104",
+      "language" : 2052,
+      "sizeBytes" : 11468
+    }, {
+      "type" : "ICON",
+      "typeId" : 3,
+      "id" : "1",
+      "language" : 2052,
+      "sizeBytes" : 1128
+    }, {
+      "type" : "ICON",
+      "typeId" : 3,
+      "id" : "2",
+      "language" : 2052,
+      "sizeBytes" : 4264
+    }, {
+      "type" : "ICON",
+      "typeId" : 3,
+      "id" : "3",
+      "language" : 2052,
+      "sizeBytes" : 9640
+    }, {
+      "type" : "ICON",
+      "typeId" : 3,
+      "id" : "4",
+      "language" : 2052,
+      "sizeBytes" : 81819
+    }, {
+      "type" : "GROUP_ICON",
+      "typeId" : 14,
+      "id" : "108",
+      "language" : 2052,
+      "sizeBytes" : 62
+    }, {
+      "type" : "VERSION",
+      "typeId" : 16,
+      "id" : "1",
+      "language" : 2052,
+      "sizeBytes" : 1024
+    }, {
+      "type" : "MANIFEST",
+      "typeId" : 24,
+      "id" : "1",
+      "language" : 1033,
+      "sizeBytes" : 653
+    } ]
+  },
+  "version" : {
+    "fileVersion" : "1.0.0.0",
+    "productVersion" : "1.0.0.1",
+    "strings" : {
+      "000004b0" : {
+        "CompanyName" : "3DMGAME",
+        "FileDescription" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer",
+        "FileVersion" : "1.0.0.0",
+        "InternalName" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer",
+        "LegalCopyright" : "FLiNG Copyright (C) 2025",
+        "OriginalFilename" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe",
+        "ProductName" : "Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer",
+        "ProductVersion" : "1.0.0.9"
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+Imports of Monster Hunter Wilds v1.0-v20251216 Plus 61 Trainer.exe
+==================================================================
+
+KERNEL32.dll   (129 symbols)
+    WideCharToMultiByte
+    MultiByteToWideChar
+    UnmapViewOfFile
+    CreateFileMappingW
+    MapViewOfFile
+    Sleep
+    GetCurrentProcessId
+    LoadLibraryW
+    GetProcAddress
+    GetModuleHandleA
+    LoadLibraryA
+    InitializeCriticalSectionEx
+    DeleteCriticalSection
+    GetModuleHandleW
+    DecodePointer
+    GetModuleFileNameW
+    HeapAlloc
+    HeapFree
+    HeapReAlloc
+    HeapSize
+    GetProcessHeap
+    GetTempPathW
+    WaitNamedPipeW
+    ReadFile
+    GetPrivateProfileStringW
+    WritePrivateProfileStringW
+    FindResourceW
+    LoadResource
+    SizeofResource
+    LockResource
+    LoadLibraryExW
+    GetFileAttributesW
+    FreeLibrary
+    GetProcessTimes
+    GetSystemTimeAsFileTime
+    IsWow64Process
+    SetLastError
+    GetFileSizeEx
+    ResumeThread
+    WaitForSingleObject
+    LocalFree
+    CreateDirectoryW
+    LCMapStringW
+    QueryFullProcessImageNameW
+    MoveFileW
+    SetEndOfFile
+    WriteConsoleW
+    SetStdHandle
+    SetEnvironmentVariableW
+    FreeEnvironmentStringsW
+    GetEnvironmentStringsW
+    GetCommandLineW
+    WriteFile
+    CreateFileW
+    GetLastError
+    GetCurrentProcess
+    CloseHandle
+    GetCommandLineA
+    GetOEMCP
+    GetACP
+    IsValidCodePage
+    GetTimeZoneInformation
+    EnumSystemLocalesW
+    GetUserDefaultLCID
+    IsValidLocale
+    GetLocaleInfoW
+    CompareStringW
+    FlsFree
+    FlsSetValue
+    FlsGetValue
+    FlsAlloc
+    ReadConsoleW
+    GetConsoleMode
+    GetConsoleOutputCP
+    FlushFileBuffers
+    SetFilePointerEx
+    FormatMessageA
+    GetLocaleInfoEx
+    GetStringTypeW
+    ReleaseSRWLockExclusive
+    AcquireSRWLockExclusive
+    TryAcquireSRWLockExclusive
+    GetCurrentThreadId
+    FindClose
+    FindFirstFileW
+    FindFirstFileExW
+    FindNextFileW
+    GetFileAttributesExW
+    AreFileApisANSI
+    GetFileInformationByHandleEx
+    QueryPerformanceCounter
+    QueryPerformanceFrequency
+    WaitForSingleObjectEx
+    GetExitCodeThread
+    EnterCriticalSection
+    LeaveCriticalSection
+    EncodePointer
+    CompareStringEx
+    GetCPInfo
+    LCMapStringEx
+    WakeAllConditionVariable
+    SleepConditionVariableSRW
+    RtlCaptureContext
+    RtlLookupFunctionEntry
+    RtlVirtualUnwind
+    UnhandledExceptionFilter
+    SetUnhandledExceptionFilter
+    TerminateProcess
+    IsProcessorFeaturePresent
+    IsDebuggerPresent
+    GetStartupInfoW
+    InitializeSListHead
+    OutputDebugStringW
+    RaiseException
+    RtlUnwindEx
+    RtlPcToFileHeader
+    InitializeCriticalSectionAndSpinCount
+    TlsAlloc
+    TlsGetValue
+    TlsSetValue
+    TlsFree
+    CreateThread
+    ExitThread
+    FreeLibraryAndExitThread
+    GetModuleHandleExW
+    ExitProcess
+    GetStdHandle
+    GetFileType
+    RtlUnwind
+
+USER32.dll   (3 symbols)
+    SetProcessDPIAware
+    MessageBoxW
+    MessageBoxA
+
+ADVAPI32.dll   (4 symbols)
+    SetEntriesInAclW
+    ConvertStringSidToSidW
+    GetNamedSecurityInfoW
+    SetNamedSecurityInfoW
+
+SHELL32.dll   (1 symbol)
+    SHGetFolderPathW
+
+ole32.dll   (4 symbols)
+    CoTaskMemFree
+    CoCreateInstance
+    CoInitializeEx
+    CoUninitialize
+
+OLEAUT32.dll   (6 symbols)
+    #6
+    #2
+    #24
+    #23
+    #15
+    #8
+
+mscoree.dll   (1 symbol)
+    CLRCreateInstance
+
+VERSION.dll   (3 symbols)
+    GetFileVersionInfoW
+    VerQueryValueW
+    GetFileVersionInfoSizeW
+
+WINMM.dll   (1 symbol)
+    PlaySoundW
+
